@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b10vblaswsi82"
-path="res://.godot/imported/P 5.dae-0b3e53a8ab4c40e9e46ee69f21279a42.scn"
+uid="uid://bogap4wrqrhbr"
+path="res://.godot/imported/rock_single_D.gltf-0fdf93550fb0ac4bc57259a7fa5fdc45.scn"
 
 [deps]
 
-source_file="res://assets/P 5/P 5.dae"
-dest_files=["res://.godot/imported/P 5.dae-0b3e53a8ab4c40e9e46ee69f21279a42.scn"]
+source_file="res://assets/rock_single_D.gltf"
+dest_files=["res://.godot/imported/rock_single_D.gltf-0fdf93550fb0ac4bc57259a7fa5fdc45.scn"]
 
 [params]
 
@@ -41,3 +41,6 @@ materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
 _subresources={}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

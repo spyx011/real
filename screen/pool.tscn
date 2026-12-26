@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://c8xwkhtjjkfut"]
 
+[ext_resource type="Script" uid="uid://bghsujppm4vce" path="res://code/beach_world.gd" id="1_31q7h"]
+
 [node name="pool" type="Node3D" unique_id=651282323]
+script = ExtResource("1_31q7h")
