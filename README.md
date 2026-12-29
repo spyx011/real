@@ -31,6 +31,6 @@ A 3D game made in Godot 4 where you play as a fly in a kitchen.
 
 ## How to run(the itch.io)
 
-1.open this-->https://wnxvra.itch.io/real
+1.open this-->https://wnxvra.itch.io/real                                                                 
 2.hit play
 
