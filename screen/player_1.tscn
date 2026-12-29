@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cmcplqc351yts"]
+
+[ext_resource type="Script" uid="uid://dceuewl3mxrq3" path="res://code/fly_fbx.gd" id="1_gmq5e"]
+[ext_resource type="PackedScene" uid="uid://jl0c1hj3vmrn" path="res://assets/fly/fly fbx.fbx" id="2_t4pkx"]
+[ext_resource type="Script" uid="uid://dqlwoivbrb1we" path="res://code/fly.gd" id="3_t4pkx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ci1qp"]
+size = Vector3(19.997131, 10.588562, 25.259094)
+
+[node name="player1" type="CharacterBody3D" unique_id=938421905]
+script = ExtResource("1_gmq5e")
+fall_limit = 15.0
+
+[node name="fly-why damm" parent="." unique_id=780450333 instance=ExtResource("2_t4pkx")]
+transform = Transform3D(-2.1855694e-10, 0, 0.005, 0, 0.005, 0, -0.005, 0, -2.1855694e-10, 0, 0, 0)
+script = ExtResource("3_t4pkx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1761185167]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.24649048, 1.0318615, -0.06217575)
+shape = SubResource("BoxShape3D_ci1qp")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=318427227]

@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6yqiupwuou00"
-path.s3tc="res://.godot/imported/hexagons_medieval.png-14bd68e8183566e157803abb3dab38cc.s3tc.ctex"
+uid="uid://ctk6luauaqkhu"
+path.s3tc="res://.godot/imported/FLYALAS_baseColor.jpeg-0861b8a6fa3ba7d4b0ba0bf6945eceb9.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://assets/hexagons_medieval.png"
-dest_files=["res://.godot/imported/hexagons_medieval.png-14bd68e8183566e157803abb3dab38cc.s3tc.ctex"]
+source_file="res://assets/fly/FLYALAS_baseColor.jpeg"
+dest_files=["res://.godot/imported/FLYALAS_baseColor.jpeg-0861b8a6fa3ba7d4b0ba0bf6945eceb9.s3tc.ctex"]
 
 [params]
 

@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://kfnd3g7wwu4s"
-path="res://.godot/imported/rock_single_A.gltf-c59fabf71883b50994e2eb5da19aaf65.scn"
+uid="uid://baxdnpfsguwab"
+path="res://.godot/imported/scene.gltf-4d386c02a25a41746ef1d00ff5e2d1c6.scn"
 
 [deps]
 
-source_file="res://assets/rock_single_A.gltf"
-dest_files=["res://.godot/imported/rock_single_A.gltf-c59fabf71883b50994e2eb5da19aaf65.scn"]
+source_file="res://assets/fly/scene.gltf"
+dest_files=["res://.godot/imported/scene.gltf-4d386c02a25a41746ef1d00ff5e2d1c6.scn"]
 
 [params]
 
